@@ -1,18 +1,25 @@
 *Project Portfolio*
-What is the course about?
+
+
+*What is the course about?*
+
 This course teaches:
 
 Techniques for developing efficient algorithms.
 Methods to evaluate algorithm performance using time and space complexity.
 Advanced concepts like dynamic programming, greedy algorithms, divide and conquer, backtracking, and graph algorithms.
 Applications of algorithms in solving real-world problems and exploring computational limitations.
-What kind of data structures and algorithms have you studied?
+
+
+*What kind of data structures and algorithms have you studied?*
+
 Key data structures include:
 
 Arrays, linked lists, stacks, and queues for fundamental operations.
 Trees (binary, AVL, B-trees) and graphs for hierarchical and network representations.
 Hash tables for efficient searching and mapping.
 Heaps for priority-based operations.
+
 Algorithms studied include:
 
 Sorting algorithms like Quick Sort, Merge Sort, and Heap Sort.
@@ -20,7 +27,10 @@ Searching algorithms such as Binary Search.
 Graph algorithms like Dijkstra’s, Kruskal’s, and Prim’s for shortest paths and minimum spanning trees.
 Divide and Conquer for optimization problems.
 Dynamic Programming for complex problem-solving.
-How do you connect the course with real-time applications?
+
+
+*How do you connect the course with real-time applications?*
+
 The principles learned in this course are directly applicable to real-world scenarios:
 
 Pathfinding and Navigation: Graph algorithms are used in GPS systems for finding the shortest route.
